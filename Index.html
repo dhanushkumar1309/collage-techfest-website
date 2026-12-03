@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHNOVA 2026 | College TechFest</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b1a;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #10152b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #111936, #24104b);
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5ff;
+    color: #080b1a;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    color: #00e5ff;
+    margin-bottom: 30px;
+}
+
+.countdown {
+    font-size: 30px;
+    color: #ffcc00;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.events {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #151c38;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #27345d;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #ccc;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ccc;
+    font-size: 17px;
+}
+
+.contact p {
+    margin: 12px;
+    color: #ccc;
+}
+
+footer {
+    background: #10152b;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚡ TECHNOVA 2026</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>TECHNOVA 2026</h1>
+    <p>Where Innovation Meets Technology</p>
+    <p>National Level College Technical Fest</p>
+
+    <a href="#events" class="btn">Explore Events</a>
+
+    <div class="countdown">
+        <p>Fest Starts In</p>
+        <div id="timer">Loading...</div>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About TechFest</h2>
+    <p>
+        TECHNOVA 2026 is an exciting technical festival organized
+        by our college. It provides a platform for students to
+        showcase their technical skills, creativity and innovation.
+        Participate in exciting competitions, workshops and
+        technical events and experience the future of technology.
+    </p>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+    <h2>Our Events</h2>
+
+    <div class="events">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Coding Challenge</h3>
+            <p>Test your programming skills and solve exciting coding problems.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Robotics</h3>
+            <p>Showcase your robotics projects and engineering creativity.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Tech Quiz</h3>
+            <p>Challenge your knowledge of technology and innovation.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Paper Presentation</h3>
+            <p>Present your innovative ideas and research papers.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎮</div>
+            <h3>Gaming</h3>
+            <p>Participate in exciting gaming competitions.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Web Designing</h3>
+            <p>Build creative and attractive websites using your skills.</p>
+            <a href="#contact" class="btn">Register</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 College Campus, India</p>
+    <p>📧 technova@example.com</p>
+    <p>📞 +91 98765 43210</p>
+    <a href="mailto:technova@example.com" class="btn">Contact Organizers</a>
+</section>
+
+<footer>
+    <p>© 2026 TECHNOVA College TechFest | All Rights Reserved</p>
+</footer>
+
+<script>
+const festDate = new Date("December 20, 2026 09:00:00").getTime();
+
+const countdown = setInterval(function() {
+    const now = new Date().getTime();
+    const distance = festDate - now;
+
+    if (distance <= 0) {
+        document.getElementById("timer").innerHTML = "The Fest Has Started!";
+        clearInterval(countdown);
+        return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / (1000 * 60)) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    document.getElementById("timer").innerHTML =
+        days + " Days " + hours + " Hrs " +
+        minutes + " Min " + seconds + " Sec";
+}, 1000);
+</script>
+
+</body>
+</html>
